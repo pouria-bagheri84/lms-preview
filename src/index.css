@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: mikhak;
+  src: url("./assets/fonts/mikhak-400.eot"),
+  url("./assets/fonts/mikhak-400.woff2"),
+  url("./assets/fonts/mikhak-400.woff"),
+  url("./assets/fonts/mikhak-400.ttf");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: mikhak !important;
+}
+
+
+html {
+  @apply transition-colors duration-300;
+}
+
+body {
+  @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 min-h-screen;
+  font-family: 'Inter', sans-serif;
+  direction: rtl;
+  text-align: right;
+}
+
+.dark-mode-card {
+  @apply bg-white dark:bg-gray-800;
+}
+
+.dark-mode-text {
+  @apply text-gray-900 dark:text-gray-100;
+}
+
+.dark-mode-border {
+  @apply border-gray-200 dark:border-gray-700;
+}
+
+.dark-mode-bg {
+  @apply bg-gray-50 dark:bg-gray-900;
+}

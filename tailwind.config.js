@@ -1,0 +1,12 @@
+export default {
+  content: ["./index.html", "./src/**/*.{js,jsx}"],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Vazirmatn', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+}
