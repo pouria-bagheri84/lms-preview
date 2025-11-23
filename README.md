@@ -1,6 +1,6 @@
 # LearnPath LMS
 
-یک **سیستم مدیریت یادگیری (LMS)** کامل، مدرن و حرفه‌ای مشابه **roocket.ir** با **React + Tailwind CSS + Zustand**.
+یک **سیستم مدیریت یادگیری (LMS)** کامل، مدرن و حرفه‌ای **React + Tailwind CSS + Zustand**.
 
 ## ویژگی‌ها
 - ثبت‌نام و ورود
@@ -21,13 +21,13 @@
 - jsPDF
 
 ## دمو
-[https://learnpath-lms.vercel.app](https://learnpath-lms.vercel.app)
+[https://lms-preview-seven.vercel.app](https://lms-preview-seven.vercel.app)
 
 ``` admin: admin@learnpath.com ```
 
 ## نصب
 ```bash
-git clone https://github.com/mohsen-ir/learnpath-lms.git
-cd learnpath-lms
+git clone https://github.com/pouria-bagheri84/lms.git
+cd lms
 npm install
 npm run dev
